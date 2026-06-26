@@ -1,2 +1,8 @@
-# facial-age-estimation-thesis
-Code accompanying a master's thesis on facial image-based age estimation for legal threshold classification.
+# Facial Age Estimation for Legal Threshold Classification
+
+Code accompanying the master's thesis *"<thesis title>"*
+(UPTEC X, Uppsala University, 2026).
+
+Code is being added here progressively. Any material not yet
+uploaded is available on request: contact <your institutional
+email>.
